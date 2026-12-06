@@ -34,7 +34,7 @@
       ]
     },
     {
-      "source": "^/.*\\.(jpg|jpeg|png|gif|ico|svg|webp|avif|css|js|woff2|woff|ttf|otf)$",
+      "source": "/(.*)\\.(jpg|jpeg|png|gif|ico|svg|webp|avif|css|js|woff2|woff|ttf|otf)"
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
