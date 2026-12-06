@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+    <meta name="description" content="Generate Free Fire access tokens easily with SXD SHADOW's Access Generator. Extract Eat tokens from kiosgamer URLs and get your FF token instantly." />
+    <meta name="google-site-verification" content="qzVNIIPBo113_dzwY5oR37s4zWrX353ihmVUhQr_cK0" />
+    <title>Free Fire Eat To access Token Tool | ARSU FF TOOL</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Rajdhani:wght@500;600;700&family=Orbitron:wght@500;600;700;800&display=swap');
+
+        :root {
+            --primary: #d946ef;
+            --primary-glow: rgba(217, 70, 239, 0.35);
+            --dark-bg: #030014;
+        }
+
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: var(--dark-bg);
+            color: #e2e8f0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+            padding: 20px;
+            background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        .cyber-card {
+            background: rgba(10, 10, 12, 0.7);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+            box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.5);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cyber-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: 24px;
+            padding: 1px;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.15), transparent 60%);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+        }
+
+        .title-font {
+            font-family: 'Rajdhani', sans-serif;
+        }
+
+        .cyber-input {
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #fff;
+            font-family: monospace;
+            transition: all 0.3s ease;
+        }
+
+        .cyber-input:focus {
+            border-color: var(--primary);
+            background: rgba(0, 0, 0, 0.6);
+            box-shadow: 0 0 20px var(--primary-glow);
+            outline: none;
+        }
+
+        .btn-grad {
+            background-image: linear-gradient(to right, #8b5cf6 0%, #d946ef 51%, #8b5cf6 100%);
+            background-size: 200% auto;
+            transition: 0.5s;
+            border: none;
+            box-shadow: 0 0 20px rgba(217, 70, 239, 0.3);
+        }
+
+        .btn-grad:hover {
+            background-position: right center;
+            box-shadow: 0 0 30px rgba(217, 70, 239, 0.5);
+            transform: translateY(-1px);
+        }
+
+        .social-icon-btn {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: 0.2s;
+        }
+
+        .social-icon-btn:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .modal-overlay {
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(8px);
+            opacity: 0;
+            visibility: hidden;
+            transition: 0.3s;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .animate-in {
+            animation: fadeIn 0.4s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .tutorial-link {
+            background: rgba(217, 70, 239, 0.1);
+            border: 1px dashed #d946ef;
+            transition: all 0.2s;
+        }
+
+        .tutorial-link:hover {
+            background: rgba(217, 70, 239, 0.2);
+            border-color: #d946ef;
+        }
+
+        .copy-btn-success {
+            background-color: #10b981 !important;
+            transition: 0.2s;
+        }
+
+        .scroll-box {
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.15) 0%, rgba(217, 70, 239, 0.1) 100%);
+            border-left: 3px solid #d946ef;
+            max-height: 120px;
+            overflow-y: auto;
+            padding: 12px;
+            border-radius: 8px;
+            font-family: monospace;
+            font-size: 11px;
+            word-break: break-all;
+            color: #fff;
+        }
+
+        .scroll-box-large {
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.15) 0%, rgba(217, 70, 239, 0.1) 100%);
+            border-left: 3px solid #d946ef;
+            max-height: 250px;
+            overflow-y: auto;
+            padding: 12px;
+            border-radius: 8px;
+            font-family: monospace;
+            font-size: 11px;
+            word-break: break-all;
+            color: #fff;
+            white-space: pre-wrap;
+        }
+
+        .scroll-box::-webkit-scrollbar,
+        .scroll-box-large::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .scroll-box::-webkit-scrollbar-track,
+        .scroll-box-large::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 4px;
+        }
+
+        .scroll-box::-webkit-scrollbar-thumb,
+        .scroll-box-large::-webkit-scrollbar-thumb {
+            background: #d946ef;
+            border-radius: 4px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 8px;
+        }
+
+        .info-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 8px;
+            padding: 8px 12px;
+        }
+
+        .info-item .label {
+            font-size: 9px;
+            text-transform: uppercase;
+            color: #d946ef;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+        }
+
+        .info-item .value {
+            font-size: 13px;
+            font-weight: 600;
+            color: #fff;
+            margin-top: 2px;
+            font-family: monospace;
+        }
+
+        .scroll-box-token {
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.15) 0%, rgba(217, 70, 239, 0.1) 100%);
+            border-left: 3px solid #d946ef;
+            max-height: 150px;
+            overflow-y: auto;
+            padding: 12px;
+            border-radius: 8px;
+            font-family: monospace;
+            font-size: 11px;
+            word-break: break-all;
+            color: #fff;
+        }
+
+        .scroll-box-token::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .scroll-box-token::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 4px;
+        }
+
+        .scroll-box-token::-webkit-scrollbar-thumb {
+            background: #d946ef;
+            border-radius: 4px;
+        }
+
+        /* fix for 3-column grid on small screens */
+        @media (max-width: 480px) {
+            .info-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    
+
+        /* ================= SXD SHADOW • ULTRA PREMIUM VISUAL LAYER ================= */
+        :root {
+            --primary: #a78bfa;
+            --primary-glow: rgba(139, 92, 246, .42);
+            --dark-bg: #050611;
+            --glass: rgba(13, 16, 34, .76);
+            --line: rgba(190, 180, 255, .16);
+            --mint: #67f5d2;
+        }
+        * { -webkit-tap-highlight-color: transparent; }
+        html { scroll-behavior: smooth; }
+        body {
+            position: relative;
+            isolation: isolate;
+            background:
+                radial-gradient(ellipse at 12% 12%, rgba(92, 48, 190, .22), transparent 36%),
+                radial-gradient(ellipse at 88% 78%, rgba(0, 191, 255, .13), transparent 34%),
+                radial-gradient(ellipse at 50% 0%, rgba(230, 65, 255, .10), transparent 42%),
+                #050611 !important;
+            background-attachment: fixed;
+            color: #eef0ff;
+            padding: clamp(12px, 3vw, 28px);
+        }
+        body::before, body::after {
+            content: ""; position: fixed; pointer-events: none; z-index: -1;
+            width: 42vmax; height: 42vmax; border-radius: 50%; filter: blur(75px);
+            opacity: .17; animation: auraDrift 17s ease-in-out infinite alternate;
+        }
+        body::before { top: -20vmax; left: -18vmax; background: #8b5cf6; }
+        body::after { right: -22vmax; bottom: -22vmax; background: #06b6d4; animation-delay: -8s; }
+        @keyframes auraDrift { from { transform: translate3d(0,0,0) scale(.9); } to { transform: translate3d(5vw,4vh,0) scale(1.12); } }
+        .cyber-card {
+            background: linear-gradient(145deg, rgba(19, 21, 43, .91), rgba(8, 10, 23, .88)) !important;
+            border: 1px solid rgba(183, 164, 255, .24) !important;
+            border-radius: 30px !important;
+            box-shadow: 0 30px 100px rgba(0,0,0,.58), 0 0 0 1px rgba(255,255,255,.025) inset,
+                        0 0 65px rgba(124,58,237,.12) !important;
+            backdrop-filter: blur(28px) saturate(145%);
+            -webkit-backdrop-filter: blur(28px) saturate(145%);
+            animation: cardArrive .8s cubic-bezier(.2,.8,.2,1) both;
+        }
+        .cyber-card::before {
+            background: linear-gradient(130deg, rgba(255,255,255,.26), transparent 25%, transparent 72%, rgba(103,245,210,.12)) !important;
+        }
+        .cyber-card::after {
+            content: ""; position: absolute; inset: -1px; pointer-events: none; border-radius: inherit;
+            background: linear-gradient(115deg, transparent 15%, rgba(255,255,255,.035) 42%, transparent 62%);
+            transform: translateX(-110%); animation: cardSheen 9s ease-in-out 1.5s infinite;
+        }
+        @keyframes cardArrive { from { opacity: 0; transform: translateY(22px) scale(.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
+        @keyframes cardSheen { 0%, 72%, 100% { transform: translateX(-110%); } 88% { transform: translateX(110%); } }
+        .title-font { font-family: 'Orbitron', 'Rajdhani', sans-serif !important; letter-spacing: .035em; }
+        h1 { text-shadow: 0 0 28px rgba(167,139,250,.24); }
+        .cyber-input {
+            min-height: 54px; border-radius: 15px !important;
+            background: rgba(3, 5, 17, .72) !important;
+            border: 1px solid rgba(167,139,250,.23) !important;
+            box-shadow: inset 0 1px 0 rgba(255,255,255,.035), 0 8px 25px rgba(0,0,0,.12);
+            font-family: 'Space Grotesk', sans-serif !important;
+        }
+        .cyber-input::placeholder { color: #737895 !important; }
+        .cyber-input:focus { border-color: #b9a2ff !important; box-shadow: 0 0 0 4px rgba(139,92,246,.12), 0 0 28px rgba(139,92,246,.17) !important; }
+        .btn-grad {
+            position: relative; overflow: hidden; min-height: 57px; border-radius: 16px !important;
+            background: linear-gradient(105deg, #6d42e8 0%, #b342ed 42%, #377cf6 100%) !important;
+            background-size: 220% 100% !important; box-shadow: 0 12px 32px rgba(124,58,237,.28), inset 0 1px 0 rgba(255,255,255,.22) !important;
+            transition: transform .25s ease, box-shadow .25s ease, background-position .5s ease !important;
+        }
+        .btn-grad::before { content: ""; position: absolute; top: -80%; left: -35%; width: 24%; height: 260%; background: rgba(255,255,255,.25); transform: rotate(25deg); transition: left .7s ease; }
+        .btn-grad:hover { transform: translateY(-3px) !important; background-position: 100% 50% !important; box-shadow: 0 16px 38px rgba(124,58,237,.42) !important; }
+        .btn-grad:hover::before { left: 120%; }
+        .btn-grad:active { transform: translateY(0) scale(.99) !important; }
+        .btn-grad:disabled { opacity: .72; cursor: wait; }
+        .social-icon-btn, .tutorial-link, .info-item, #output .bg-black\/40, #termsModal > div {
+            box-shadow: inset 0 1px 0 rgba(255,255,255,.035);
+        }
+        .social-icon-btn {
+            min-height: 48px; border-radius: 13px !important; border-color: rgba(167,139,250,.14) !important;
+            background: rgba(255,255,255,.035) !important; transition: .25s ease !important;
+        }
+        .social-icon-btn:hover { background: rgba(139,92,246,.13) !important; border-color: rgba(167,139,250,.45) !important; box-shadow: 0 8px 24px rgba(0,0,0,.2); }
+        .tutorial-link { border: 1px solid rgba(167,139,250,.32) !important; border-radius: 15px !important; background: linear-gradient(110deg, rgba(124,58,237,.15), rgba(8,145,178,.08)) !important; }
+        .tutorial-link:hover { background: linear-gradient(110deg, rgba(124,58,237,.24), rgba(8,145,178,.13)) !important; border-color: rgba(167,139,250,.62) !important; }
+        .bg-white\/5.border.border-white\/10.rounded-xl { background: rgba(255,255,255,.028) !important; border-color: rgba(167,139,250,.13) !important; border-radius: 17px !important; }
+        .info-item { background: linear-gradient(145deg, rgba(139,92,246,.10), rgba(255,255,255,.025)) !important; border-color: rgba(167,139,250,.18) !important; border-radius: 12px !important; min-width: 0; }
+        .info-item .label { color: #b9a2ff !important; letter-spacing: .09em; }
+        .info-item .value { overflow-wrap: anywhere; }
+        .scroll-box, .scroll-box-large, .scroll-box-token { background: rgba(3,5,17,.68) !important; border-left-color: #a78bfa !important; border: 1px solid rgba(167,139,250,.17); border-left: 3px solid #a78bfa !important; border-radius: 12px !important; line-height: 1.65; }
+        .scroll-box::-webkit-scrollbar-thumb, .scroll-box-large::-webkit-scrollbar-thumb, .scroll-box-token::-webkit-scrollbar-thumb { background: linear-gradient(#c084fc,#38bdf8) !important; }
+        .modal-overlay { background: rgba(2,3,12,.82) !important; backdrop-filter: blur(16px) !important; }
+        #termsModal > div { background: linear-gradient(145deg,#15152a,#090b18) !important; border-color: rgba(167,139,250,.25) !important; border-radius: 23px !important; }
+        .animate-in { animation: resultEnter .38s cubic-bezier(.2,.8,.2,1) both !important; }
+        @keyframes resultEnter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+        .copy-btn-success { background: #059669 !important; color: white !important; }
+        a, button { touch-action: manipulation; }
+        button:focus-visible, a:focus-visible { outline: 2px solid #a78bfa; outline-offset: 3px; }
+        @media (max-width: 480px) {
+            body { padding: 12px; align-items: flex-start; }
+            .cyber-card { border-radius: 24px !important; }
+            .info-grid { grid-template-columns: 1fr 1fr !important; }
+            .info-item { padding: 9px !important; }
+            .info-item .value { font-size: 12px !important; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+        }
+
+        /* Mobile performance + accessibility pass */
+        @media (max-width: 600px), (pointer: coarse) {
+            body { background-attachment: scroll !important; }
+            body::before, body::after { animation: none !important; filter: none !important; }
+            .cyber-card { animation: none !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+            .cyber-card::after, .btn-grad::after, .paste-pro-btn::after,
+            .tutorial-premium::after, .howto-premium::before,
+            .social-links-premium > a::after { animation: none !important; display: none !important; }
+            .social-icon-btn, .info-item, .paste-pro-btn, .tutorial-premium,
+            .howto-premium, .social-links-premium > a, .btn-grad {
+                animation: none !important;
+                backdrop-filter: none !important;
+                -webkit-backdrop-filter: none !important;
+                transition-duration: .12s !important;
+            }
+            .cyber-card:hover, .info-item:hover, .social-links-premium > a:hover { transform: none !important; }
+        }
+        #termsModal { overflow-y: auto; }
+        #termsModal > div { max-height: min(82dvh, 680px); overflow-y: auto; overscroll-behavior: contain; }
+
+        /* ================= END VISUAL-ONLY LAYER ================= */
+
+
+
+        /* ULTRA PRO motion layer — visual-only enhancements */
+        body { isolation: isolate; position: relative; }
+        body::before, body::after {
+            content: ""; position: fixed; inset: -25%; pointer-events: none; z-index: -1;
+        }
+        body::before {
+            background:
+              radial-gradient(ellipse at 18% 20%, rgba(124,58,237,.22), transparent 34%),
+              radial-gradient(ellipse at 82% 28%, rgba(6,182,212,.16), transparent 32%),
+              radial-gradient(ellipse at 55% 85%, rgba(217,70,239,.16), transparent 36%);
+            filter: blur(18px); animation: ambientDrift 18s ease-in-out infinite alternate;
+        }
+        body::after {
+            inset: 0; z-index: 20; opacity: .13;
+            background: linear-gradient(110deg, transparent 0%, rgba(255,255,255,.035) 48%, transparent 52%);
+            background-size: 220% 100%; animation: cinematicSweep 12s linear infinite;
+        }
+        .cyber-card {
+            border-color: rgba(167,139,250,.22);
+            box-shadow: 0 25px 80px rgba(0,0,0,.48), 0 0 55px rgba(124,58,237,.10), inset 0 1px 0 rgba(255,255,255,.06);
+            animation: cardReveal .85s cubic-bezier(.2,.8,.2,1) both;
+            transition: border-color .35s ease, box-shadow .35s ease, transform .35s ease;
+        }
+        .cyber-card:hover { border-color: rgba(103,232,249,.32); box-shadow: 0 30px 90px rgba(0,0,0,.52), 0 0 65px rgba(124,58,237,.15); }
+        .cyber-card::after {
+            content: ""; position: absolute; top: -80%; left: -70%; width: 55%; height: 260%;
+            transform: rotate(25deg); pointer-events: none;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,.045), transparent);
+            animation: cardShimmer 10s ease-in-out infinite;
+        }
+        .title-font { letter-spacing: .045em; text-shadow: 0 0 24px rgba(217,70,239,.18); }
+        .cyber-input { border-color: rgba(167,139,250,.23); box-shadow: inset 0 2px 12px rgba(0,0,0,.24); }
+        .cyber-input:focus { border-color: #67e8f9; box-shadow: 0 0 0 3px rgba(103,232,249,.09), 0 0 28px rgba(124,58,237,.22); }
+        .btn-grad { position: relative; overflow: hidden; isolation: isolate; background-image: linear-gradient(110deg,#6d28d9,#a21caf,#2563eb,#0891b2,#6d28d9); background-size: 300% 100%; animation: gradientFlow 9s ease infinite; box-shadow: 0 10px 30px rgba(124,58,237,.22), inset 0 1px 0 rgba(255,255,255,.22); }
+        .btn-grad::after { content:""; position:absolute; inset:0; transform:translateX(-130%); background:linear-gradient(105deg,transparent 25%,rgba(255,255,255,.28) 50%,transparent 75%); animation: buttonShine 4.8s ease-in-out infinite; pointer-events:none; }
+        .social-icon-btn, .tutorial-link, .info-item { backdrop-filter: blur(12px); }
+        .social-icon-btn:hover, .info-item:hover { box-shadow: 0 0 22px rgba(103,232,249,.08); }
+        .paste-pro-btn {
+            color: #f5f3ff; border: 1px solid rgba(103,232,249,.32);
+            background: linear-gradient(115deg,rgba(124,58,237,.22),rgba(8,145,178,.16),rgba(217,70,239,.18));
+            background-size: 220% 100%; box-shadow: 0 7px 22px rgba(8,145,178,.10), inset 0 1px 0 rgba(255,255,255,.08);
+            transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease, background-position .5s ease;
+        }
+        .paste-pro-btn:hover { transform: translateY(-2px); border-color: rgba(103,232,249,.7); background-position: 100% 0; box-shadow: 0 10px 28px rgba(8,145,178,.18), 0 0 18px rgba(124,58,237,.14); }
+        .paste-pro-btn:active { transform: translateY(0) scale(.98); }
+        .paste-pro-btn:disabled { opacity: .7; cursor: wait; }
+        .info-item { transition: transform .25s ease, border-color .25s ease; }
+        .info-item:hover { transform: translateY(-2px); border-color: rgba(217,70,239,.28); }
+        @keyframes ambientDrift { 0% { transform: translate3d(-2%, -1%, 0) scale(1); } 100% { transform: translate3d(2%, 2%, 0) scale(1.08); } }
+        @keyframes cinematicSweep { 0% { background-position: 180% 0; } 100% { background-position: -180% 0; } }
+        @keyframes cardReveal { from { opacity: 0; transform: translateY(18px) scale(.985); filter: blur(5px); } to { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); } }
+        @keyframes cardShimmer { 0%, 58%, 100% { left: -75%; opacity: 0; } 66% { opacity: 1; } 82% { left: 140%; opacity: 0; } }
+        @keyframes gradientFlow { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+        @keyframes buttonShine { 0%, 58% { transform: translateX(-130%); } 82%,100% { transform: translateX(130%); } }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+        }
+
+
+        /* PREMIUM NEON MOTION LAYER — visual-only enhancements */
+        :root {
+            --neo-violet: #a78bfa;
+            --neo-cyan: #67e8f9;
+            --neo-pink: #f0abfc;
+            --neo-lime: #bef264;
+        }
+        body { background-attachment: fixed; }
+        .ambient-orb { filter: blur(46px) saturate(145%); opacity: .28; }
+        .cyber-card {
+            isolation: isolate;
+            transform-origin: 50% 40%;
+            animation: cardReveal .85s cubic-bezier(.2,.8,.2,1) both, cardFloat 8s ease-in-out 1s infinite;
+        }
+        .cyber-card::before {
+            background: linear-gradient(125deg, rgba(103,232,249,.42), transparent 20%, rgba(240,171,252,.22) 52%, transparent 72%, rgba(190,242,100,.18)) !important;
+            background-size: 220% 220% !important;
+            animation: borderPrism 8s ease-in-out infinite alternate;
+        }
+        .cyber-input {
+            background-image: linear-gradient(115deg, rgba(139,92,246,.045), rgba(6,182,212,.035), rgba(217,70,239,.045)) !important;
+            background-size: 240% 100% !important;
+            transition: border-color .3s ease, box-shadow .3s ease, background-position .8s ease, transform .25s ease !important;
+        }
+        .cyber-input:hover { border-color: rgba(103,232,249,.42) !important; background-position: 100% 0 !important; }
+        .cyber-input:focus { transform: translateY(-1px); }
+        .paste-pro-btn {
+            position: relative; overflow: hidden; isolation: isolate;
+            min-width: 104px; min-height: 42px; text-transform: none; font-size: 13px !important;
+            letter-spacing: .04em !important; border-radius: 13px !important;
+            background: linear-gradient(110deg, rgba(124,58,237,.30), rgba(8,145,178,.25), rgba(217,70,239,.27), rgba(132,204,22,.14));
+            background-size: 280% 100%; animation: gradientFlow 7s ease infinite;
+        }
+        .paste-pro-btn::after {
+            content: ""; position: absolute; inset: 0; pointer-events: none;
+            background: linear-gradient(110deg, transparent 20%, rgba(255,255,255,.22) 48%, transparent 72%);
+            transform: translateX(-130%); animation: buttonShine 5.5s ease-in-out infinite;
+        }
+        .paste-pro-btn i, .paste-pro-btn span { position: relative; z-index: 1; }
+        .paste-pro-btn:hover { filter: saturate(1.25) brightness(1.12); }
+        .social-icon-btn {
+            position: relative; overflow: hidden;
+            animation: softBob 5.5s ease-in-out infinite;
+        }
+        .social-icon-btn:nth-child(2n) { animation-delay: -1.7s; }
+        .social-icon-btn:nth-child(3n) { animation-delay: -3.1s; }
+        .info-item {
+            position: relative; overflow: hidden;
+            background-image: linear-gradient(130deg, rgba(139,92,246,.13), rgba(6,182,212,.06), rgba(217,70,239,.08)) !important;
+            background-size: 220% 220% !important;
+            animation: infoPrism 9s ease-in-out infinite;
+        }
+        .info-item:nth-child(2n) { animation-delay: -2.5s; }
+        .info-item:nth-child(3n) { animation-delay: -5s; }
+        .tutorial-link, .scroll-box, .scroll-box-large, .scroll-box-token {
+            box-shadow: 0 8px 24px rgba(0,0,0,.16), inset 0 1px 0 rgba(255,255,255,.045);
+            transition: border-color .3s ease, box-shadow .3s ease, transform .3s ease;
+        }
+        .tutorial-link:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(124,58,237,.16); }
+        @keyframes cardFloat { 0%,100% { translate: 0 0; } 50% { translate: 0 -3px; } }
+        @keyframes borderPrism { 0% { background-position: 0% 0%; filter: hue-rotate(0deg); } 100% { background-position: 100% 100%; filter: hue-rotate(35deg); } }
+        @keyframes infoPrism { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+        @keyframes softBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-1.5px); } }
+        @media (max-width: 420px) {
+            body { padding: 12px !important; }
+            .cyber-card { border-radius: 24px !important; }
+            .paste-pro-btn { min-width: 96px; padding-left: 13px !important; padding-right: 13px !important; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .cyber-card, .social-icon-btn, .info-item, .paste-pro-btn { animation: none !important; }
+        }
+
+
+        /* ===== NEON MOTION UPGRADE • nnn.html ===== */
+        .tutorial-premium {
+            position: relative; isolation: isolate; overflow: hidden;
+            border: 1px solid transparent !important;
+            background: linear-gradient(110deg, rgba(124,58,237,.20), rgba(14,165,233,.13), rgba(236,72,153,.18), rgba(16,185,129,.12)) padding-box,
+                        linear-gradient(110deg, #a78bfa, #22d3ee, #f472b6, #a3e635, #a78bfa) border-box !important;
+            background-size: 100% 100%, 300% 300% !important;
+            animation: tutorialFloat 4.8s ease-in-out infinite, tutorialBorder 7s linear infinite;
+            box-shadow: 0 8px 30px rgba(139,92,246,.14), inset 0 1px 0 rgba(255,255,255,.09);
+        }
+        .tutorial-premium::after {
+            content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+            background: linear-gradient(115deg, transparent 20%, rgba(255,255,255,.14) 48%, transparent 72%);
+            transform: translateX(-120%); animation: tutorialShine 6s ease-in-out infinite;
+        }
+        .howto-premium {
+            position: relative; isolation: isolate; overflow: hidden;
+            border: 1px solid rgba(103,232,249,.24) !important;
+            background: linear-gradient(145deg, rgba(13,148,136,.10), rgba(30,41,89,.30), rgba(147,51,234,.13)) !important;
+            box-shadow: 0 10px 30px rgba(6,182,212,.07), inset 0 1px 0 rgba(255,255,255,.06);
+            animation: howtoHover 7s ease-in-out infinite;
+        }
+        .howto-premium::before {
+            content: ""; position: absolute; top: 0; left: -70%; width: 45%; height: 2px;
+            background: linear-gradient(90deg, transparent, #67e8f9, #c084fc, transparent);
+            filter: drop-shadow(0 0 7px #67e8f9); animation: scanLine 5.5s ease-in-out infinite;
+        }
+        .howto-premium > * { position: relative; }
+        .howto-premium code { color: #a5f3fc !important; }
+        .howto-premium .bg-fuchsia-500\/5 { background: linear-gradient(120deg, rgba(34,211,238,.08), rgba(168,85,247,.09), rgba(244,114,182,.07)) !important; border-color: rgba(103,232,249,.18) !important; }
+        .social-links-premium > a {
+            position: relative; isolation: isolate; overflow: hidden;
+            border: 1px solid rgba(255,255,255,.12) !important;
+            background: linear-gradient(120deg, rgba(124,58,237,.12), rgba(6,182,212,.08), rgba(236,72,153,.10)) !important;
+            background-size: 240% 240% !important;
+            box-shadow: 0 6px 20px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.06);
+            animation: socialDrift 4.5s ease-in-out infinite, socialColor 9s ease-in-out infinite;
+            transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease !important;
+        }
+        .social-links-premium > a:nth-child(1) { animation-delay: 0s, -1s; }
+        .social-links-premium > a:nth-child(2) { animation-delay: -.8s, -3s; }
+        .social-links-premium > a:nth-child(3) { animation-delay: -1.6s, -5s; }
+        .social-links-premium > a:nth-child(4) { animation-delay: -2.4s, -7s; }
+        .social-links-premium > a::after {
+            content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+            background: linear-gradient(110deg, transparent 25%, rgba(255,255,255,.13) 50%, transparent 75%);
+            transform: translateX(-130%); animation: socialShine 5.5s ease-in-out infinite;
+        }
+        .social-links-premium > a:hover { transform: translateY(-4px) scale(1.025) !important; border-color: rgba(103,232,249,.42) !important; box-shadow: 0 10px 26px rgba(124,58,237,.18), 0 0 16px rgba(34,211,238,.10); }
+        .social-links-premium > a i, .social-links-premium > a img, .social-links-premium > a span { position: relative; z-index: 1; }
+        .btn-grad {
+            position: relative; isolation: isolate; overflow: hidden;
+            background-image: linear-gradient(115deg, #7c3aed, #db2777, #0891b2, #7c3aed) !important;
+            background-size: 300% 300% !important;
+            animation: generatePulse 3.6s ease-in-out infinite, generateColors 8s ease infinite;
+            box-shadow: 0 0 20px rgba(168,85,247,.30), 0 0 38px rgba(6,182,212,.10) !important;
+        }
+        .btn-grad::after {
+            content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+            background: linear-gradient(110deg, transparent 20%, rgba(255,255,255,.23) 48%, transparent 72%);
+            transform: translateX(-130%); animation: buttonShine 4.8s ease-in-out infinite;
+        }
+        .btn-grad:hover { transform: translateY(-3px) scale(1.01) !important; box-shadow: 0 0 28px rgba(217,70,239,.42), 0 0 42px rgba(6,182,212,.16) !important; }
+        .cyber-input { border-color: rgba(167,139,250,.27) !important; box-shadow: inset 0 1px 0 rgba(255,255,255,.035), 0 0 0 1px rgba(34,211,238,.025); }
+        .cyber-input:focus { box-shadow: 0 0 0 3px rgba(34,211,238,.09), 0 0 24px rgba(168,85,247,.22) !important; }
+        @keyframes tutorialFloat { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-3px) rotate(.15deg); } }
+        @keyframes tutorialBorder { 0% { background-position: 0 0, 0% 50%; } 100% { background-position: 0 0, 300% 50%; } }
+        @keyframes tutorialShine { 0%,55% { transform: translateX(-120%); } 82%,100% { transform: translateX(130%); } }
+        @keyframes howtoHover { 0%,100% { transform: translateY(0); box-shadow: 0 10px 30px rgba(6,182,212,.07); } 50% { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(139,92,246,.13); } }
+        @keyframes scanLine { 0%,15% { left: -70%; opacity: 0; } 30% { opacity: 1; } 70%,100% { left: 130%; opacity: 0; } }
+        @keyframes socialDrift { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+        @keyframes socialColor { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+        @keyframes socialShine { 0%,65% { transform: translateX(-130%); } 88%,100% { transform: translateX(130%); } }
+        @keyframes generatePulse { 0%,100% { box-shadow: 0 0 20px rgba(168,85,247,.30), 0 0 38px rgba(6,182,212,.10); } 50% { box-shadow: 0 0 30px rgba(236,72,153,.32), 0 0 48px rgba(34,211,238,.18); } }
+        @keyframes generateColors { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+        @media (prefers-reduced-motion: reduce) {
+            .tutorial-premium, .howto-premium, .howto-premium::before, .social-links-premium > a, .social-links-premium > a::after, .btn-grad, .btn-grad::after { animation: none !important; }
+        }
+
+    
+        /* Readability + asset visibility repair */
+        html, body { color: #f8fafc !important; }
+        .cyber-card { color: #f8fafc !important; }
+        .cyber-card p, .cyber-card li, .cyber-card span, .cyber-card label { text-shadow: 0 1px 2px rgba(0,0,0,.45); }
+        .text-gray-400, .text-gray-500, .text-gray-600 { color: #aeb8cc !important; }
+        .text-white { color: #ffffff !important; }
+        .title-font { color: #fff !important; }
+        .tutorial-premium, .howto-premium, .social-links-premium > a, .btn-grad { color: #fff !important; }
+        .tutorial-premium > *, .btn-grad > *, .social-links-premium > a > * { position: relative; z-index: 2; }
+        .tutorial-premium p { color: #dce5f5 !important; }
+        .howto-premium p, .howto-premium span { color: #d1d9e8; }
+        .howto-premium .text-green-500 { color: #4ade80 !important; }
+        .cyber-input { color: #fff !important; background-color: rgba(5,10,27,.92) !important; }
+        .cyber-input::placeholder { color: #9aa7bd !important; opacity: 1 !important; }
+        .paste-pro-btn { color: #fff !important; }
+        #btn { color: #fff !important; min-height: 64px; }
+        #btn, #btn * { opacity: 1 !important; visibility: visible !important; }
+        .social-icon-btn img, .tutorial-link img { display: block !important; opacity: 1 !important; visibility: visible !important; }
+        .social-icon-btn { min-height: 58px !important; }
+        .social-icon-btn img { width: 28px !important; height: 28px !important; object-fit: contain !important; }
+        @media (max-width: 420px) { .cyber-card { padding: 20px !important; } h1 { overflow-wrap: anywhere; } }
+
+    
+        /* BBB readability patch: keep every control and label visible on mobile */
+        .btn-grad {
+            min-height: 68px !important;
+            padding: 18px 16px !important;
+            color: #ffffff !important;
+            font-size: 15px !important;
+            font-weight: 900 !important;
+            letter-spacing: .11em !important;
+            line-height: 1.35 !important;
+            text-shadow: 0 2px 8px rgba(8, 10, 30, .6) !important;
+            background: linear-gradient(110deg, #6d28d9 0%, #c026d3 35%, #db2777 68%, #0891b2 100%) !important;
+            background-size: 260% 260% !important;
+            border: 1px solid rgba(255,255,255,.35) !important;
+            z-index: 1 !important;
+        }
+        .btn-grad::before { content: none !important; }
+        .btn-grad::after { z-index: 0 !important; }
+        .btn-grad > *, #btn i { z-index: 2 !important; position: relative !important; color: #fff !important; }
+        #btn { display: flex !important; align-items: center !important; justify-content: center !important; gap: 10px !important; opacity: 1 !important; visibility: visible !important; }
+        .tutorial-premium { background: linear-gradient(115deg, #4338ca 0%, #7c3aed 32%, #0891b2 100%) !important; border: 1px solid rgba(196,181,253,.65) !important; box-shadow: 0 10px 28px rgba(79,70,229,.22), inset 0 1px 0 rgba(255,255,255,.22) !important; }
+        .tutorial-premium p { color: #fff !important; font-size: 11px !important; font-weight: 800 !important; line-height: 1.5 !important; letter-spacing: .015em !important; opacity: 1 !important; }
+        .tutorial-premium span { color: #fff !important; font-weight: 900 !important; }
+        .tutorial-premium i, .tutorial-premium svg { opacity: 1 !important; visibility: visible !important; }
+        .howto-premium { background: linear-gradient(145deg, rgba(19,24,48,.98), rgba(25,20,48,.98)) !important; border-color: rgba(129,140,248,.28) !important; }
+        .cyber-input { min-height: 62px !important; font-size: 15px !important; }
+        .paste-pro-btn { min-height: 48px !important; background: linear-gradient(120deg, #4338ca, #7e22ce, #0e7490) !important; border: 1px solid rgba(165,180,252,.55) !important; box-shadow: 0 6px 20px rgba(99,102,241,.18) !important; }
+        @media (max-width: 420px) {
+            .btn-grad { min-height: 66px !important; font-size: 14px !important; letter-spacing: .07em !important; }
+            .tutorial-premium p { font-size: 11px !important; }
+        }
+
+    </style>
+</head>
+<body>
+    <div aria-hidden="true" class="ambient-orb ambient-orb-one"></div>
+
+    <div class="w-full max-w-[480px] relative z-10">
+        <div class="cyber-card p-6 sm:p-8">
+
+            <!-- Header with updated logo -->
+            <div class="flex flex-col items-center mb-6">
+                <div class="relative w-20 h-20 mb-3 rounded-full p-1 bg-gradient-to-tr from-purple-500 to-fuchsia-500 shadow-[0_0_40px_rgba(217,70,239,0.3)]">
+                    <!-- Logo image from user-provided URL -->
+                    <img src="https://i.ibb.co/d4dbBKrQ/IMG-20261024-211041.png"
+class="w-full h-full rounded-full object-cover bg-black"
+alt="SXD SHADOW Logo" />
+                </div>
+                <h1 class="text-2xl font-bold title-font text-white text-center leading-tight">
+                    ACCESS GENERATOR <br />
+                    <span class="text-fuchsia-400 text-lg font-normal">by SHADOW (Arsu)</span>
+                </h1>
+            </div>
+
+            <!-- Tutorial Link (only one) -->
+            <a href="https://t.me/OREOSELLER" target="_blank" class="tutorial-link tutorial-premium w-full flex items-center justify-between gap-2 p-3 rounded-xl mb-6 transition group">
+                <div class="flex items-center gap-3">
+                    <img src="https://raw.githubusercontent.com/3455795/EAT-TOKEN/refs/heads/main/image/YouTube.png" class="w-5 h-5 object-contain" alt="YT" onerror="this.src='https://raw.githubusercontent.com/KillerSharmaBot/Eat-Token/refs/heads/main/image/YouTube.png'" />
+                    <div class="text-left">
+                        <span class="text-[11px] font-bold text-white uppercase tracking-wider">FULL TUTORIAL</span>
+                        <p class="text-[11px] sm:text-xs font-extrabold text-white/95 tracking-wide">Click to watch how to get EAT token</p>
+                    </div>
+                </div>
+                <i class="fas fa-arrow-right text-fuchsia-400 group-hover:translate-x-1 transition"></i>
+            </a>
+
+            <!-- How to use -->
+            <div class="howto-premium bg-white/5 border border-white/10 rounded-xl p-4 mb-6">
+                <div class="flex items-center gap-2 mb-3 border-b border-white/5 pb-2">
+                    <i class="fas fa-book-open text-fuchsia-400 text-xs"></i>
+                    <span class="text-xs font-bold text-white uppercase tracking-wider">How to use</span>
+                </div>
+                <div class="space-y-4">
+                    <div class="flex gap-3 text-[11px] text-gray-400">
+                        <span class="bg-fuchsia-500/20 text-fuchsia-400 font-bold px-2 py-0.5 rounded text-[10px] h-fit mt-0.5">1</span>
+                        <div>
+                            <p>Select Provider &amp; Login below.</p>
+                            <p class="text-[10px] text-green-500 mt-0.5"><i class="fas fa-shield-alt"></i> Safe: Official Garena Server (No Scam Risk)</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3 text-[11px] text-gray-400">
+                        <span class="bg-fuchsia-500/20 text-fuchsia-400 font-bold px-2 py-0.5 rounded text-[10px] h-fit mt-0.5">2</span>
+                        <div class="w-full">
+                            <p class="mb-2">After login, copy the URL containing <code class="text-fuchsia-300">eat=</code> parameter</p>
+                            <div class="bg-fuchsia-500/5 border border-fuchsia-500/10 p-2 rounded mb-2">
+                                <p class="text-[10px] text-gray-400 mb-1">Example URL:</p>
+                                <code class="text-[9px] text-gray-300 break-all block leading-tight">https://discstore.kiosgamer.com.id/?eat=14f060774299fb93a5...&amp;lang=en&amp;region=IND&amp;account_id=7669969208&amp;nickname=...</code>
+                            </div>
+                            <p class="text-[10px] text-gray-500">The tool will extract the eat token automatically</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3 text-[11px] text-gray-400">
+                        <span class="bg-fuchsia-500/20 text-fuchsia-400 font-bold px-2 py-0.5 rounded text-[10px] h-fit mt-0.5">3</span>
+                        <p>Paste the URL or just the <strong class="text-white">Eat Token</strong> below and click GENERATE</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Provider Login -->
+            <div class="mb-5">
+                <div class="flex justify-between items-end mb-2">
+                    <span class="text-xs font-bold text-gray-400 uppercase tracking-wider">Select Provider &amp; Login</span>
+                </div>
+                <div class="grid grid-cols-5 gap-2">
+                    <a href="https://auth.garena.com/universal/oauth?platform=8&response_type=code&locale=en-SG&client_id=100067&redirect_uri=https://api.ff.garena.co.id/auth/auth/callback_n?site=https://api-discountstore.kiosgamer.gameid.garena.co.id/oauth/callback_redirect/" target="_blank" class="social-icon-btn h-11 rounded-lg flex items-center justify-center">
+                        <img src="https://raw.githubusercontent.com/3455795/EAT-TOKEN/refs/heads/main/image/Google.png" class="w-5 h-5 object-contain" onerror="this.src='https://raw.githubusercontent.com/KillerSharmaBot/Eat-Token/refs/heads/main/image/Google.png'" />
+                    </a>
+                    <a href="https://auth.garena.com/universal/oauth?platform=3&response_type=code&locale=en-SG&client_id=100067&redirect_uri=https://api.ff.garena.co.id/auth/auth/callback_n?site=https://api-discountstore.kiosgamer.gameid.garena.co.id/oauth/callback_redirect/" target="_blank" class="social-icon-btn h-11 rounded-lg flex items-center justify-center">
+                        <img src="https://raw.githubusercontent.com/3455795/EAT-TOKEN/refs/heads/main/image/Facebook.png" class="w-5 h-5 object-contain" onerror="this.src='https://raw.githubusercontent.com/KillerSharmaBot/Eat-Token/refs/heads/main/image/Facebook.png'" />
+                    </a>
+                    <a href="https://auth.garena.com/universal/oauth?platform=10&response_type=code&locale=en-SG&client_id=100067&redirect_uri=https://api.ff.garena.co.id/auth/auth/callback_n?site=https://api-discountstore.kiosgamer.gameid.garena.co.id/oauth/callback_redirect/" target="_blank" class="social-icon-btn h-11 rounded-lg flex items-center justify-center">
+                        <i class="fab fa-apple text-xl text-white"></i>
+                    </a>
+                    <a href="https://auth.garena.com/universal/oauth?platform=11&response_type=code&locale=en-SG&client_id=100067&redirect_uri=https://api.ff.garena.co.id/auth/auth/callback_n?site=https://api-discountstore.kiosgamer.gameid.garena.co.id/oauth/callback_redirect/" target="_blank" class="social-icon-btn h-11 rounded-lg flex items-center justify-center">
+                        <img src="https://raw.githubusercontent.com/3455795/EAT-TOKEN/refs/heads/main/image/X.png" class="w-5 h-5 object-contain rounded-full" onerror="this.src='https://raw.githubusercontent.com/KillerSharmaBot/Eat-Token/refs/heads/main/image/X.png'" />
+                    </a>
+                    <a href="https://auth.garena.com/universal/oauth?platform=5&response_type=code&locale=en-SG&client_id=100067&redirect_uri=https://api.ff.garena.co.id/auth/auth/callback_n?site=https://api-discountstore.kiosgamer.gameid.garena.co.id/oauth/callback_redirect/" target="_blank" class="social-icon-btn h-11 rounded-lg flex items-center justify-center">
+                        <img src="https://raw.githubusercontent.com/3455795/EAT-TOKEN/refs/heads/main/image/VK.png" class="w-5 h-5 object-contain rounded-full" onerror="this.src='https://raw.githubusercontent.com/KillerSharmaBot/Eat-Token/refs/heads/main/image/VK.png'" />
+                    </a>
+                </div>
+            </div>
+
+            <!-- Input -->
+            <div class="mb-5">
+                <div class="relative group">
+                    <input type="text" id="tokenInp" class="cyber-input w-full rounded-xl py-3.5 pl-4 pr-10 text-sm placeholder-gray-600" placeholder="Paste kiosgamer URL or Eat token here..." autocomplete="off" />
+                    <button onclick="clearInput()" id="clearBtn" class="absolute right-3 top-3.5 text-gray-500 hover:text-red-500 transition hidden">
+                        <i class="fas fa-times text-lg"></i>
+                    </button>
+                </div>
+                <div class="mt-3">
+                    <span class="text-[10px] text-gray-500">Supports full URL or raw token</span>
+                </div>
+            </div>
+
+            <!-- Generate Button -->
+            <button onclick="processToken()" id="btn" class="btn-grad w-full rounded-xl py-4 font-bold title-font text-white text-base tracking-widest flex items-center justify-center gap-2 mb-6">
+                GENERATE ACCESS <i class="fas fa-arrow-right text-xs"></i>
+            </button>
+
+            <!-- Player banner (shown only when the API returns banner data) -->
+            <div id="bannerContainer" class="hidden animate-in mb-6">
+                <div class="bg-black/40 border border-fuchsia-500/30 rounded-xl p-4">
+                    <div class="text-[10px] font-bold text-fuchsia-400 uppercase tracking-wider mb-3 text-center">Player Banner</div>
+                    <img id="bannerImage" src="" alt="Player Banner" class="w-full rounded-lg" style="max-height:200px;object-fit:contain;background:rgba(0,0,0,.3);" />
+                </div>
+            </div>
+
+            <!-- Output -->
+            <div id="output" class="hidden animate-in mb-6">
+                <div class="bg-black/40 border border-fuchsia-500/30 rounded-xl p-4 relative overflow-hidden">
+                    <!-- Player profile: nickname, region, UID and level -->
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <div class="label">Nickname</div>
+                            <div class="value" id="nick">-</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="label">Region</div>
+                            <div class="value" id="reg">-</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="label">Account UID</div>
+                            <div class="value" id="aid">-</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="label">Level</div>
+                            <div class="value" id="level">-</div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4 mt-4">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-[10px] font-bold text-fuchsia-400 uppercase tracking-wider">Access Token</span>
+                            <button onclick="copyAccessTokenOnly()" id="copyTokenBtn" class="text-[10px] bg-fuchsia-600/40 hover:bg-fuchsia-600 px-3 py-1.5 rounded-lg transition flex items-center gap-1">
+                                <i class="fas fa-copy text-[10px]"></i> COPY
+                            </button>
+                        </div>
+                        <div class="scroll-box-token" id="accessTokenDisplay">-</div>
+                    </div>
+
+                    <div id="jwtContainer" class="mb-4 hidden">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-[10px] font-bold text-fuchsia-400 uppercase tracking-wider">JWT Token</span>
+                            <button onclick="copyJwtTokenOnly()" id="copyJwtBtn" class="text-[10px] bg-fuchsia-600/40 hover:bg-fuchsia-600 px-3 py-1.5 rounded-lg transition flex items-center gap-1">
+                                <i class="fas fa-copy text-[10px]"></i> COPY
+                            </button>
+                        </div>
+                        <div class="scroll-box" id="jwtTokenDisplay">-</div>
+                    </div>
+
+                    <div class="mb-2">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-[10px] font-bold text-fuchsia-400 uppercase tracking-wider">Full API Response</span>
+                            <button onclick="copyFullResponse()" id="copyFullResponseBtn" class="text-[10px] bg-fuchsia-600/40 hover:bg-fuchsia-600 px-3 py-1.5 rounded-lg transition flex items-center gap-1">
+                                <i class="fas fa-copy text-[10px]"></i> COPY
+                            </button>
+                        </div>
+                        <div class="scroll-box-large" id="apiResponseDisplay">Waiting for response...</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Error -->
+            <div id="error-box" class="hidden animate-in mb-6">
+                <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-4 text-center">
+                    <i class="fas fa-exclamation-triangle text-red-500 text-2xl mb-2"></i>
+                    <h3 class="text-red-400 font-bold text-sm uppercase tracking-wider" id="error-title">Error</h3>
+                    <p class="text-[10px] text-gray-500 mt-1" id="error-message">Please try again later.</p>
+                </div>
+            </div>
+
+            <!-- Social Links (ARSU) -->
+            <div class="border-t border-white/5 pt-5">
+                <p class="text-[10px] text-gray-500 text-center uppercase tracking-widest mb-3">Connect With ARSU</p>
+                <div class="grid grid-cols-2 gap-2 social-links-premium">
+                    <!-- WhatsApp -->
+                    <a href="https://youtube.com/@Arsu4x" target="_blank" class="flex items-center gap-2 p-2.5 rounded-xl bg-[#1a1a1a] hover:bg-green-500/10 border border-white/5 hover:border-green-500/30 transition group">
+                        <i class="fab fa-whatsapp text-xl text-green-400"></i>
+                        <span class="text-xs font-medium text-gray-400 group-hover:text-white">WhatsApp</span>
+                    </a>
+                    <!-- YouTube -->
+                    <a href="https://youtube.com/@Arsu4x" target="_blank" class="flex items-center gap-2 p-2.5 rounded-xl bg-[#1a1a1a] hover:bg-red-500/10 border border-white/5 hover:border-red-500/30 transition group">
+                        <img src="https://raw.githubusercontent.com/3455795/EAT-TOKEN/refs/heads/main/image/YouTube.png" class="w-6 h-6 rounded-full" onerror="this.src='https://raw.githubusercontent.com/KillerSharmaBot/Eat-Token/refs/heads/main/image/YouTube.png'" />
+                        <span class="text-xs font-medium text-gray-400 group-hover:text-white">YouTube</span>
+                    </a>
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/" target="_blank" class="flex items-center gap-2 p-2.5 rounded-xl bg-[#1a1a1a] hover:bg-pink-500/10 border border-white/5 hover:border-pink-500/30 transition group">
+                        <img src="https://raw.githubusercontent.com/3455795/EAT-TOKEN/refs/heads/main/image/Instagram.png" class="w-6 h-6 rounded-full" onerror="this.src='https://raw.githubusercontent.com/KillerSharmaBot/Eat-Token/refs/heads/main/image/Instagram.png'" />
+                        <span class="text-xs font-medium text-gray-400 group-hover:text-white">Instagram</span>
+                    </a>
+                    <!-- Telegram -->
+                    <a href="https://t.me/Arsu_4x" class="flex items-center gap-2 p-2.5 rounded-xl bg-[#1a1a1a] hover:bg-[#29b6f6]/10 border border-white/5 hover:border-[#29b6f6]/30 transition group">
+                        <img src="https://raw.githubusercontent.com/3455795/EAT-TOKEN/refs/heads/main/image/Telegram.png" class="w-6 h-6 rounded-full" onerror="this.src='https://raw.githubusercontent.com/KillerSharmaBot/Eat-Token/refs/heads/main/image/Telegram.png'" />
+                        <span class="text-xs font-medium text-gray-400 group-hover:text-white">Telegram</span>
+                    </a>
+                </div>
+                <div class="text-center mt-4">
+                    <button onclick="openModal('termsModal')" class="text-[10px] text-gray-600 hover:text-gray-400 underline transition">Terms &amp; Conditions</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Terms Modal -->
+    <div id="termsModal" class="modal-overlay fixed inset-0 z-50 flex items-center justify-center p-4">
+        <div class="bg-[#0f0f13] border border-white/10 w-full max-w-sm rounded-2xl p-6 relative shadow-2xl">
+            <button onclick="closeModal('termsModal')" class="absolute top-4 right-4 text-gray-500 hover:text-white">
+                <i class="fas fa-times"></i>
+            </button>
+            <h3 class="text-lg font-bold text-white mb-4 title-font uppercase tracking-widest text-center">Terms &amp; Conditions</h3>
+            <div class="text-xs text-gray-400 space-y-3 leading-relaxed font-light text-justify">
+                <p>This website does not store any sensitive details. We only store basic data to provide quality &amp; fast service.</p>
+                <p class="text-fuchsia-400"><strong>Disclaimer:</strong> Use this tool at your own risk. The developer is not responsible for any misuse.</p>
+                <p style="color: red;">Do not use these tokens to <strong>Violate Garena Terms &amp; Conditions</strong> and do not try any kind of automations.</p>
+                <p>The Owner Of This Web Made This tool For Educational purpose for Developers.</p>
+                <p>By using this website, you explicitly agree to our terms and conditions.</p>
+            </div>
+            <button onclick="closeModal('termsModal')" class="w-full mt-6 py-2.5 rounded-lg bg-white/5 hover:bg-white/10 text-white text-xs font-bold transition">I AGREE</button>
+        </div>
+    </div>
+
+    <script>
+        let currentResponseData = null;
+        const tokenInp = document.getElementById('tokenInp');
+        const clearBtn = document.getElementById('clearBtn');
+
+        tokenInp.addEventListener('input', function() {
+            if (tokenInp.value.length === 0) {
+                clearBtn.classList.add('hidden');
+            } else {
+                clearBtn.classList.remove('hidden');
+            }
+        });
+
+        function clearInput() {
+            tokenInp.value = '';
+            clearBtn.classList.add('hidden');
+            tokenInp.focus();
+        }
+
+        tokenInp.addEventListener("keydown", function(event) {
+            if (event.key === "Enter") {
+                event.preventDefault();
+                processToken();
+            }
+        });
+
+        function extractEatToken(input) {
+            const value = String(input || '').trim();
+            if (!value) return '';
+            try {
+                if (/^https?:\/\//i.test(value)) {
+                    const parsed = new URL(value);
+                    const token = parsed.searchParams.get('eat');
+                    return token ? token.trim() : '';
+                }
+            } catch (_) {
+                return '';
+            }
+            // A raw token is accepted only when it does not look like a URL.
+            if (/[\s<>]/.test(value) || value.includes('://')) return '';
+            return value;
+        }
+
+        function decodeNickname(encoded) {
+            if (!encoded) return '-';
+            try {
+                const decoded = atob(encoded);
+                if (/^[\x20-\x7E]+$/.test(decoded)) {
+                    return decoded;
+                }
+                return encoded;
+            } catch (_) {
+                return encoded;
+            }
+        }
+
+        function copyAccessTokenOnly() {
+            if (currentResponseData && (currentResponseData.token_access || currentResponseData.access_token)) {
+                copyToClipboard(currentResponseData.token_access || currentResponseData.access_token, document.getElementById('copyTokenBtn'), 'COPIED!');
+            } else {
+                const displayElem = document.getElementById('accessTokenDisplay');
+                if (displayElem && displayElem.innerText !== '-' && displayElem.innerText !== '--' && displayElem.innerText !==
+                    'No access_token field in response') {
+                    copyToClipboard(displayElem.innerText, document.getElementById('copyTokenBtn'), 'COPIED!');
+                } else {
+                    alert('No access token available to copy');
+                }
+            }
+        }
+
+        function copyJwtTokenOnly() {
+            if (currentResponseData && (currentResponseData.token || currentResponseData.jwt_token || currentResponseData.jwt)) {
+                copyToClipboard(currentResponseData.token || currentResponseData.jwt_token || currentResponseData.jwt, document.getElementById('copyJwtBtn'), 'JWT COPIED!');
+            } else {
+                alert('No JWT token available to copy');
+            }
+        }
+
+        function copyFullResponse() {
+            const responseText = document.getElementById('apiResponseDisplay').innerText;
+            if (responseText && responseText !== "Waiting for response...") {
+                copyToClipboard(responseText, document.getElementById('copyFullResponseBtn'), 'FULL COPIED!');
+            } else {
+                alert('No response data to copy');
+            }
+        }
+
+        function copyToClipboard(text, btnElement, successMsg) {
+            if (!text) return;
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(() => {
+                    showCopyFeedback(btnElement, successMsg);
+                }).catch(() => {
+                    fallbackCopy(text, btnElement, successMsg);
+                });
+            } else {
+                fallbackCopy(text, btnElement, successMsg);
+            }
+        }
+
+        function fallbackCopy(text, btnElement, successMsg) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            textarea.setSelectionRange(0, 99999);
+            document.execCommand('copy');
+            document.body.removeChild(textarea);
+            showCopyFeedback(btnElement, successMsg);
+        }
+
+        function showCopyFeedback(btnElement, msg) {
+            const originalText = btnElement.innerHTML;
+            btnElement.innerHTML = `<i class="fas fa-check text-[10px]"></i> ${msg}`;
+            btnElement.classList.add('copy-btn-success');
+            setTimeout(() => {
+                btnElement.innerHTML = originalText;
+                btnElement.classList.remove('copy-btn-success');
+            }, 2000);
+        }
+
+        async function processToken() {
+            const input = tokenInp.value.trim();
+            const btn = document.getElementById('btn');
+            const out = document.getElementById('output');
+            const errBox = document.getElementById('error-box');
+            const errorTitle = document.getElementById('error-title');
+            const errorMessage = document.getElementById('error-message');
+            const bannerContainer = document.getElementById('bannerContainer');
+            const bannerImage = document.getElementById('bannerImage');
+
+            out.classList.add('hidden');
+            errBox.classList.add('hidden');
+            bannerContainer.classList.add('hidden');
+            bannerImage.onerror = null;
+            bannerImage.removeAttribute('src');
+            document.getElementById('jwtContainer').classList.add('hidden');
+            ['nick', 'reg', 'aid', 'level', 'accessTokenDisplay', 'jwtTokenDisplay'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.innerText = '-';
+            });
+            document.getElementById('apiResponseDisplay').innerText = 'Waiting for response...';
+            currentResponseData = null;
+
+            if (!input) {
+                tokenInp.focus();
+                return;
+            }
+
+            const eatToken = extractEatToken(input);
+            if (!eatToken) {
+                errorTitle.innerText = 'Invalid Input';
+                errorMessage.innerText = 'Enter a raw token or a valid URL containing the eat parameter.';
+                errBox.classList.remove('hidden');
+                return;
+            }
+
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> GENERATING...';
+            btn.disabled = true;
+
+            // Reference API: this endpoint receives the supplied EAT token and returns profile/token fields.
+            const apiUrl = `https://access.killersharmabot.online/access?access_token=${encodeURIComponent(eatToken)}`;
+
+            try {
+                const controller = new AbortController();
+                const timeoutId = setTimeout(() => controller.abort(), 20000);
+                let response;
+                let text;
+                try {
+                    response = await fetch(apiUrl, {
+                        method: 'GET',
+                        headers: { 'Accept': 'application/json' },
+                        signal: controller.signal,
+                        cache: 'no-store'
+                    });
+                    text = await response.text();
+                } finally {
+                    clearTimeout(timeoutId);
+                }
+
+                let result;
+                try {
+                    result = JSON.parse(text);
+                } catch (_) {
+                    result = { error: 'The API returned an invalid JSON response.' };
+                }
+                document.getElementById('apiResponseDisplay').innerText = JSON.stringify(result, null, 2);
+
+                if (!response.ok || result.success === false || result.error) {
+                    currentResponseData = null;
+                    errorTitle.innerText = /invalid|expired|eat token|access token/i.test(String(result.error || result.message || ''))
+                        ? 'Invalid or Expired Token' : 'API Error';
+                    errorMessage.innerText = result.error || result.message || `Request failed (HTTP ${response.status}).`;
+                    errBox.classList.remove('hidden');
+                    return;
+                }
+
+                currentResponseData = result;
+                const payload = result?.jwt_decoded?.payload || result?.decoded?.payload || result?.payload || {};
+                const firstValue = (...values) => {
+                    for (const value of values) {
+                        if (value !== undefined && value !== null && String(value).trim() !== '') return value;
+                    }
+                    return '-';
+                };
+
+                const rawNickname = firstValue(result.nickname, result.nickName, result.name, payload.nickname, payload.nickName);
+                const nickname = rawNickname === '-' ? '-' : decodeNickname(String(rawNickname));
+                const region = firstValue(result.lockRegion, result.noti_region, result.region, payload.lockRegion, payload.noti_region, payload.region);
+                const uid = firstValue(result.account_uid, result.accountId, result.account_id, result.Uid, result.uid,
+                    payload.account_uid, payload.accountId, payload.account_id, payload.uid);
+                const level = firstValue(result.level, result.player_level, result.account_level, result.lv,
+                    payload.level, payload.player_level, payload.account_level, payload.lv);
+
+                document.getElementById('nick').innerText = String(nickname);
+                document.getElementById('reg').innerText = String(region);
+                document.getElementById('aid').innerText = String(uid);
+                document.getElementById('level').innerText = String(level);
+
+                const accessToken = firstValue(result.token_access, result.access_token);
+                document.getElementById('accessTokenDisplay').innerText = accessToken === '-' ? 'No access token field in response' : String(accessToken);
+
+                const jwtToken = firstValue(result.token, result.jwt_token, result.jwt);
+                if (jwtToken !== '-') {
+                    document.getElementById('jwtTokenDisplay').innerText = String(jwtToken);
+                    document.getElementById('jwtContainer').classList.remove('hidden');
+                }
+
+                // Render a banner only when the API supplies the required player fields.
+                const headPic = firstValue(result.headPic, result.head_pic, payload.headPic, payload.head_pic);
+                const bannerId = firstValue(result.bannerId, result.banner_id, payload.bannerId, payload.banner_id);
+                if (headPic !== '-' && bannerId !== '-' && nickname !== '-' && level !== '-') {
+                    const bannerUrl = `https://image.killersharmabot.online/banner-image?key=FFPlayerInfoBot&headPic=${encodeURIComponent(headPic)}&bannerId=${encodeURIComponent(bannerId)}&name=${encodeURIComponent(String(nickname))}&level=${encodeURIComponent(String(level))}`;
+                    bannerImage.onload = () => bannerContainer.classList.remove('hidden');
+                    bannerImage.onerror = () => bannerContainer.classList.add('hidden');
+                    bannerImage.src = bannerUrl;
+                }
+
+                out.classList.remove('hidden');
+            } catch (error) {
+                errorTitle.innerText = error && error.name === 'AbortError' ? 'Request Timed Out' : 'Network Error';
+                errorMessage.innerText = error && error.name === 'AbortError'
+                    ? 'The server took too long to respond. Please try again later.'
+                    : 'Could not reach the API. Check your connection and try again.';
+                errBox.classList.remove('hidden');
+            } finally {
+                btn.innerHTML = 'GENERATE ACCESS <i class="fas fa-arrow-right text-xs"></i>';
+                btn.disabled = false;
+            }
+        }
+
+        function openModal(id) {
+            document.getElementById(id).classList.add('active');
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).classList.remove('active');
+        }
+
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                document.querySelectorAll('.modal-overlay.active').forEach(modal => modal.classList.remove('active'));
+            }
+        });
+
+        const modals = document.querySelectorAll('.modal-overlay');
+        for (let i = 0; i < modals.length; i++) {
+            modals[i].addEventListener('click', function(e) {
+                if (e.target === this) {
+                    this.classList.remove('active');
+                }
+            });
+        }
+    </script>
+
+    <!-- ============================================================ -->
+    <!-- FIX for GitHub Pages deployment error:                         -->
+    <!-- Error: Get Pages site failed. Not Found                       -->
+    <!-- Solution: Enable GitHub Pages in your repo settings:          -->
+    <!-- 1. Go to https://github.com/barmanraaj49-ui settings/pages -->
+    <!-- 2. Set Source to "GitHub Actions" or "Deploy from a branch"   -->
+    <!-- 3. Save and re-run the workflow.                             -->
+    <!-- ============================================================ -->
+</body>
+</html>
